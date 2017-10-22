@@ -15,3 +15,13 @@ There's no catch. Open-CGF is free and always will be. Our business model is to 
 
 # Installation
 _'Place Holder'_
+
+# DIS
+## What's DIS?
+Distributed Interactive Simulation (DIS) is a communication protocol that allows simulations to interact. It is a broadcast-style protocol which is filtered via exercise ID. A typical communication packet is called a PDU (Protocol Data Unit) tells a simulator where a given entity is, what the entity is, where it is heading, etc... DIS is commonly found in military simulations, but is gaining popularity outside of the defence sector.
+
+## Why do you use it?
+DIS is our protocol of choice, as it is the de-facto standard for 99% of military simulations. It's also very easy to implement and requires no third-party software. This makes it very attractive for an open-source system, such as Open-CGF.
+
+## What versions of DIS do you support?
+We support DIS 5, 6 and 7.
