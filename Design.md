@@ -12,6 +12,8 @@ Diagrams are created using [Sketchboard](https://sketchboard.me/hAIVdVZyvyHE#/).
 ### DIS Interface
 [Open-DIS](http://open-dis.sourceforge.net/Open-DIS.html)
 
+![DIS Interface diagram](https://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/DIS-Interface-Diagram.png)
+
 ### Visualisation
 [NASA Worldwind](https://worldwind.arc.nasa.gov/java/)
 
