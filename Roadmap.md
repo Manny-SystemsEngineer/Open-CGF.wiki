@@ -1,5 +1,7 @@
 Open-CGF will be released incrementally, following the release plan below. There are no set dates for release as of this time. As well as the features seen on this page, documentation will also be updated, along with distribution methods. 
 
+Please note that this roadmap may be subject to change, based on user requests.
+
 # Releases
 ## 1
 ### Summary
