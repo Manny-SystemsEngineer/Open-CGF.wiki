@@ -14,9 +14,20 @@ Diagrams are created using [Sketchboard](https://sketchboard.me/hAIVdVZyvyHE#/).
 
 ### Visualisation
 [NASA Worldwind](https://worldwind.arc.nasa.gov/java/)
+
 Note: this is only supported on Windows operating systems
 
 Visualisation will be via MIL-STD 2525 iconography provided by either NASA Worldwind or the DOD Mission Command's [MIL-STD 2525 Java rendering libary](https://github.com/missioncommand/mil-sym-java)
 
 ### Terrain Server
 _`Place holder`_
+
+# Detailed Design
+## Package Structure
+_'Place holder'_
+
+## Classes
+_'Place holder'_
+
+## Interfaces
+_'Place holder'_
