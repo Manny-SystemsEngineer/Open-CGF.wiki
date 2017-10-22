@@ -5,8 +5,8 @@ Open-CGF is an open-source conflict simulator inspired by the USA's DOD Mission 
 
 Diagrams are created using [Sketchboard](https://sketchboard.me/hAIVdVZyvyHE#/).
 
-![High-Level Architecture](https://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/high-level-architecture.png)
-**High-Level Architecture**
+![High-Level Architecture](https://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/High-Level-Diagram.png)
+
 
 ## Components
 ### DIS Interface
