@@ -3,6 +3,8 @@ Open-CGF is an open-source conflict simulator inspired by the USA's DOD Mission 
 
 ![Mission Command Logo](https://missioncommand.github.io/img/mc-logo.png)
 
+Diagrams are created using [Sketchboard](https://sketchboard.me/hAIVdVZyvyHE#/).
+
 ## Components
 ### DIS Interface
 [Open-DIS](http://open-dis.sourceforge.net/Open-DIS.html)
