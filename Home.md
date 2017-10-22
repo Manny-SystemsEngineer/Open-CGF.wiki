@@ -5,6 +5,13 @@ The open-source Computer Generated Forces program.
 
 Welcome to the Open-CGF wiki!
 
+## Where to start...
+For those of you who just want to dive in, there's a [quick start guide](https://github.com/Manny-SystemsEngineer/Open-CGF/wiki/User-Guide#quick-start) available.
+
+If you've got questions, then head over to our [FAQ page](https://github.com/Manny-SystemsEngineer/Open-CGF/wiki/FAQ).
+
+Anyone wishing to contribute should take a look at our page on [contributing](https://github.com/Manny-SystemsEngineer/Open-CGF/wiki/Contribute).
+
 ## Contact
 Any feedback, questions or feature requests please feel free to contact us at: manny.systemsengineer@gmail.com
 
