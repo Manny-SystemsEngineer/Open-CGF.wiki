@@ -10,3 +10,6 @@ Open-CGF is an open-source conflict simulator inspired by the USA's DOD Mission 
 ### Visualisation
 [NASA Worldwind](https://worldwind.arc.nasa.gov/java/)
 Note: this is only supported on Windows operating systems
+
+### Terrain Server
+_`Place holder`_
