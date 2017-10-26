@@ -1,7 +1,7 @@
 # High-level Design
-Open-CGF is an open-source conflict simulator inspired by the USA's Department Of Defence (DOD) Mission Command. It is intended to provide a generic platform for interfacing with other DIS systems.
+Open-CGF is an open-source conflict simulator inspired by the USA's Department Of Defence (DOD) [Mission Command](https://missioncommand.github.io/). It is intended to provide a generic platform for interfacing with other DIS systems.
 
-![Mission Command Logo](https://missioncommand.github.io/img/mc-logo.png)
+![Mission Command Logo](https://missioncommand.github.io/img/shake-350.png)
 
 Diagrams are created using [Sketchboard](https://sketchboard.me/hAIVdVZyvyHE#/).
 
