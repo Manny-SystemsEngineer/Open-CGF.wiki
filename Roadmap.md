@@ -21,13 +21,13 @@ Unit Expansion - for this release, the primary objectives are to make the DIS en
 * Path Finding Modelling
 * Unit Control Interface
 
-## 3 - RED DRUM
+## 3 - ROWDY SUN
 ### Summary
 ### Features
 * Visual Model Database
 * Physics Modelling
 
-## 4 - ROWDY SUN
+## 4 - RED DRUM
 ### Summary
 ### Features
 * AAR
