@@ -20,4 +20,4 @@ We'd love to hear from you!
 
 For those of you who are interested, here is a screen shot of the current version of Open-CGF:
 
-![Screen shot of Open-CGF](https://drive.google.com/open?id=0B3BJlchlJshPUjU1MldRWEdTNjdhQzRxUmI4LWZUZWwyVDBV)
+![Screen shot of Open-CGF](https://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/open-CGF_Screenshot_2017-11-09.png)
