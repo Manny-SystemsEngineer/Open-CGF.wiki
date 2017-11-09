@@ -17,3 +17,7 @@ Anyone wishing to contribute should take a look at our page on [contributing](ht
 Any feedback, questions or feature requests please feel free to contact us at: manny.systemsengineer@gmail.com
 
 We'd love to hear from you!
+
+For those of you who are interested, here is a screen shot of the current version of Open-CGF:
+
+![Screen shot of Open-CGF](https://drive.google.com/open?id=0B3BJlchlJshPUjU1MldRWEdTNjdhQzRxUmI4LWZUZWwyVDBV)
