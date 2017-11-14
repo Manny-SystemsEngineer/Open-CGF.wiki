@@ -1,4 +1,4 @@
-![Open-CGF Logo](https://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/Open-CGF%20Logo.png?raw=true) 
+![Open-CGF Logo](hhttps://github.com/Manny-SystemsEngineer/Open-CGF/blob/master/LogoSample_ByTailorBrands.jpg) 
 
 The open-source Computer Generated Forces solution.
 
